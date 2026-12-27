@@ -1,0 +1,2 @@
+# End-to-End-Supply-Chain-Performance-Profitability-Analysis
+End-to-end supply chain analysis using Python, Pandas, Excel and Power BI. Cleaned data, built 9 pivot tables and charts, and developed a 3-page dashboard with DAX measures and dynamic Top N analysis. Tracked sales, profit, YoY growth and delivery performance, identified high-performing markets and suggested sales and delivery improvements.
